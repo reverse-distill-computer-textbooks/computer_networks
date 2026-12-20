@@ -1,0 +1,62 @@
+[
+  {
+    "file": "README.md",
+    "title": "Computer Networks",
+    "part": "Overview"
+  },
+  {
+    "file": "ch01.md",
+    "title": "1. How networks fit together",
+    "part": "Layers"
+  },
+  {
+    "file": "ch02.md",
+    "title": "2. Signals and transmission links",
+    "part": "Layers"
+  },
+  {
+    "file": "ch03.md",
+    "title": "3. Reliable delivery across one link",
+    "part": "Layers"
+  },
+  {
+    "file": "ch04.md",
+    "title": "4. Sharing a transmission medium",
+    "part": "Layers"
+  },
+  {
+    "file": "ch05.md",
+    "title": "5. Routing across networks",
+    "part": "Layers"
+  },
+  {
+    "file": "ch06.md",
+    "title": "6. End-to-end transport",
+    "part": "Layers"
+  },
+  {
+    "file": "ch07.md",
+    "title": "7. Services above transport",
+    "part": "Layers"
+  },
+  {
+    "file": "ch08.md",
+    "title": "8. Protecting networked systems",
+    "part": "Security and further reading"
+  },
+  {
+    "file": "ch09.md",
+    "title": "9. How to read onward",
+    "part": "Security and further reading"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable examples",
+    "part": "Companions"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and coverage",
+    "part": "Companions"
+  }
+]
